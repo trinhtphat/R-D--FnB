@@ -41,7 +41,7 @@ Người dùng có template đã chốt thì theo đúng template đó.
 
 - Ingredients cho khách: tối giản, gợi hình, bỏ thứ khách không cần biết (saline, nước lọc). Đưa 3 option để chọn. Cảnh báo dị ứng luôn giữ.
 - Ký hiệu D1, D2, D3 giữ nguyên và có bảng chú thích. Không tự đổi thành tên món.
-- Bảng màu mặc định: header `#111418`, chữ header và vạch nhấn `#C6F432`, dòng xen kẽ `#F2F4F5` / trắng, cột ghi chú `#EEFBC0`, chữ `#111418`. Áp bằng `scripts/apply_palette.py`.
+- Bảng màu: M (lime và cam), chi tiết ở `references/bang-mau-sheet.md`. Áp bằng `scripts/apply_palette.py`. Đổi màu không đổi bố cục.
 
 ## 5. Kiểm tra trước khi gửi
 1. Recalculate, không còn lỗi công thức.
